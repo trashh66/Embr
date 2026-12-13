@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Embr" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/ember_bg</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowDisablePreview">false</item>
+    </style>
+    <color name="ember_bg">#FF0D0A09</color>
+    <color name="ember_accent">#FFFF6A2B</color>
+</resources>

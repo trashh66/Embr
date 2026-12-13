@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">embr</string>
+    <string name="service_name">embr home button</string>
+    <string name="service_description">Opens embr when you press Home, instead of the Amazon home screen.</string>
+    <string name="search_hint">Search movies &amp; shows</string>
+    <string name="settings">Settings</string>
+    <string name="home_button">Home button</string>
+    <string name="home_button_on">On: embr opens when you press Home</string>
+    <string name="home_button_off">Off: turn on "embr home button" in Accessibility</string>
+    <string name="refresh_apps">Refresh apps</string>
+    <string name="refresh_apps_sub">Re-read installed apps and their tiles</string>
+    <string name="firetv_settings">Fire TV settings</string>
+    <string name="firetv_settings_sub">Network, display, apps, remotes</string>
+    <string name="about">About</string>
+    <string name="free_memory">Free up memory</string>
+    <string name="free_memory_on">On: closes background apps on Home, except your last app and anything playing</string>
+    <string name="free_memory_off">Off</string>
+    <string name="phone_setup">VPN configuration</string>
+    <string name="phone_setup_sub">Add servers from your phone</string>
+</resources>

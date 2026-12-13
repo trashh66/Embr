@@ -1,0 +1,7 @@
+-keep class com.wireguard.** { *; }
+-keepclassmembers class app.anyware.** { *** Companion; }
+-keepclasseswithmembers class app.anyware.** { kotlinx.serialization.KSerializer serializer(...); }
+-keep,includedescriptorclasses class app.anyware.**$$serializer { *; }
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
